@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /games/tower-blox/play.html
+
+Sitemap: https://YOUR-SITE.pages.dev/sitemap.xml
